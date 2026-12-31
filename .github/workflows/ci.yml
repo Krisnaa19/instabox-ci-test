@@ -1,0 +1,13 @@
+name: CI
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: instabox-medium
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          whoami
+          uname -a
+          nproc
+          free -h
+          df -h
